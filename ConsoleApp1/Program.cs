@@ -148,7 +148,7 @@ namespace ConsoleApp1
                     if (page.PageName == firstLetter)
                     {
                         rightPage = page;
-                        break;
+
                     }
                 }
                 foreach (var page in pages)
@@ -180,11 +180,11 @@ namespace ConsoleApp1
             Book book = new Book();
 
             
-            book.AddPeople(new People("Smith", "555-0101"));
-            book.AddPeople(new People("Smitsh", "555-0101"));
-            book.AddPeople(new People("Johnson", "555-0102"));
-            book.AddPeople(new People("Williams", "555-0103"));
-            book.AddPeople(new People("Brown", "555-0104"));
+            book.AddPeople(new People("smith", "555-0101"));
+            book.AddPeople(new People("ivanov", "555-0101"));
+            book.AddPeople(new People("dyrov", "555-0102"));
+            book.AddPeople(new People("mask", "555-0103"));
+            book.AddPeople(new People("brown", "555-0104"));
             book.AddPeople(new People("slava", "555-1486"));
 
             while (true)
